@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img</name>
+   <tag></tag>
+   <elementGuidId>69bedd6c-1452-4c07-b7b8-df7885a8f46b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='accordionList']/div[2]/div/div/div[2]/div/img</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.list-method-button.collapsed > div.row.row-16.align-items-center > div.col-auto > div.icon > img</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>950fdd5b-242b-4918-a466-05f8c30bfa93</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/paymentv2/images/icons/mics/64x64-bank.svg</value>
+      <webElementGuid>ce32d187-7a61-4c7d-8a46-4633e35fdd02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;accordionList&quot;)/div[@class=&quot;list-method-item accordion-item&quot;]/div[@class=&quot;list-method-button collapsed&quot;]/div[@class=&quot;row row-16 align-items-center&quot;]/div[@class=&quot;col-auto&quot;]/div[@class=&quot;icon&quot;]/img[1]</value>
+      <webElementGuid>3e361e56-fa3d-4de9-b61a-ca590969542b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='accordionList']/div[2]/div/div/div[2]/div/img</value>
+      <webElementGuid>57d7e9e8-d946-43bf-89ef-95c17ab256e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div[2]/div/img</value>
+      <webElementGuid>6e0e295c-fdc5-4586-a4ac-c77bf1d586ca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/paymentv2/images/icons/mics/64x64-bank.svg']</value>
+      <webElementGuid>7573bb62-686c-40dc-a2b3-cdd2ebb8251c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

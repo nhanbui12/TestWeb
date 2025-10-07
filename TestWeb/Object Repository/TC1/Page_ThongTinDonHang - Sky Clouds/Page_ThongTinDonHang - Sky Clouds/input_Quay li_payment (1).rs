@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Quay li_payment (1)</name>
+   <tag></tag>
+   <elementGuidId>3613eb0c-5fb6-4416-876a-f123daa4797f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@name='payment']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>input[name=&quot;payment&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>5fc58eb8-9ec2-41ba-9322-7b8f4746d8e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>5f72dd29-7a77-41c3-9280-7a453128d7df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>payment</value>
+      <webElementGuid>66e6f066-a195-4561-ae96-b7afb2b726c3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-outline-danger</value>
+      <webElementGuid>e59064bc-08f3-410c-b81a-47f908f92748</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>Thanh toán VNPay</value>
+      <webElementGuid>247168c0-b61e-44c2-9caf-0e25fd62fec7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/div[@class=&quot;container&quot;]/main[@class=&quot;pb-3&quot;]/form[1]/div[@class=&quot;p-4 rounded border row text-danger fw-bold&quot;]/div[@class=&quot;mb-6 row&quot;]/div[@class=&quot;col-6 text-end&quot;]/input[@class=&quot;btn btn-outline-danger&quot;]</value>
+      <webElementGuid>5474118c-1b11-4f04-ba72-34d652fe4abd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@name='payment']</value>
+      <webElementGuid>c8fe0963-5ae8-4307-8fe6-1e204cbd48bd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div[2]/input</value>
+      <webElementGuid>ce6a9c89-56d7-401d-8b32-d077c9e934ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'submit' and @name = 'payment']</value>
+      <webElementGuid>73718a82-094c-4074-9ebd-6a623c77c1ed</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

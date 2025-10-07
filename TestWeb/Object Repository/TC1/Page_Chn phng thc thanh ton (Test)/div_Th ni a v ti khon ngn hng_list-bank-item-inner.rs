@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Th ni a v ti khon ngn hng_list-bank-item-inner</name>
+   <tag></tag>
+   <elementGuidId>9be0480a-3cac-49a5-a8ba-ca9e863dcccc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='NCB']/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#NCB > div.list-bank-item-inner</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8812ec55-22e6-4fb0-8ba0-257c6f5f5ebf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>list-bank-item-inner</value>
+      <webElementGuid>54473618-6e82-42cd-b873-b133557e5d68</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;NCB&quot;)/div[@class=&quot;list-bank-item-inner&quot;]</value>
+      <webElementGuid>aded8155-6abe-4104-a593-8806e299db38</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='NCB']/div</value>
+      <webElementGuid>11bedaa4-b6d5-4e2e-8481-4354128fb39a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[15]/button/div</value>
+      <webElementGuid>0de503e5-04c2-406f-8467-8daff5d9ee7c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Khng ng_ubtn-text</name>
+   <tag></tag>
+   <elementGuidId>ef7e0bd2-2852-4418-b12d-464d8104da66</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@id='btnAgree']/div/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnAgree > div.ubtn-inner > span.ubtn-text</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>2c86a305-78fb-400d-8801-e0a0db37c89d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ubtn-text</value>
+      <webElementGuid>a556d334-b85c-4859-982b-18b7543e93e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Đồng ý &amp; Tiếp tục</value>
+      <webElementGuid>308bfc72-41f1-4faa-877d-f29658643ec8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnAgree&quot;)/div[@class=&quot;ubtn-inner&quot;]/span[@class=&quot;ubtn-text&quot;]</value>
+      <webElementGuid>3ab1d789-e3cf-4913-b2f1-059c74624bee</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//a[@id='btnAgree']/div/span</value>
+      <webElementGuid>86894ed7-6c74-4298-a269-a12e1a269fc6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Không đồng ý'])[1]/following::span[1]</value>
+      <webElementGuid>97a20a3b-069c-4868-b206-2ab1647f7b75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='tại đây'])[1]/following::span[2]</value>
+      <webElementGuid>544abfa1-408f-429d-99b3-b6ac49510205</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Đồng ý &amp; Tiếp tục']/parent::*</value>
+      <webElementGuid>0ee7049f-10f5-45fb-8fde-cbed6d16ff3a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[7]/div/div/div[3]/div/div[2]/a/div/span</value>
+      <webElementGuid>a19632c0-dcaa-4695-b29c-ea8898c9f963</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Đồng ý &amp; Tiếp tục' or . = 'Đồng ý &amp; Tiếp tục')]</value>
+      <webElementGuid>6a369aec-b2fe-403b-a842-112dc090ef11</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
